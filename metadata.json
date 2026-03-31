@@ -1,0 +1,5 @@
+{
+  "name": "OG by the Lake",
+  "description": "Kolkata's ultimate lakeside dining escape featuring North Indian, Chinese, and Italian flavors with a serene Bali-themed ambience.",
+  "requestFramePermissions": ["geolocation"]
+}

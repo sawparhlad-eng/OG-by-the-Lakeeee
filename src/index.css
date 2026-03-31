@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+  --color-accent: #f97316;
+  --color-bali-green: #2d4a3e;
+  --color-bali-sand: #f5f2ed;
+}
+
+@layer base {
+  body {
+    @apply font-sans bg-bali-sand text-bali-green;
+  }
+  h1, h2, h3, h4 {
+    @apply font-serif;
+  }
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-md border border-white/20 shadow-xl;
+}
+
+.btn-primary {
+  @apply bg-bali-green text-white px-8 py-3 rounded-full font-medium transition-all hover:opacity-90 hover:scale-105 active:scale-95 cursor-pointer;
+}
+
+.btn-outline {
+  @apply border-2 border-bali-green text-bali-green px-8 py-3 rounded-full font-medium transition-all hover:bg-bali-green hover:text-white cursor-pointer;
+}
