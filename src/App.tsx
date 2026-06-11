@@ -101,16 +101,15 @@ const Navbar = () => {
 
 const Hero = () => {
   return (
-    <section className="relative h-screen flex items-center justify-center overflow-hidden">
+    <section className="relative h-[100dvh] min-h-[600px] flex items-center justify-center overflow-hidden">
       {/* Background with overlay */}
       <div className="absolute inset-0 z-0">
         <img 
-          src="https://scontent.fccu2-3.fna.fbcdn.net/v/t39.30808-6/535109503_122215750700058358_166753588802139369_n.png?_nc_cat=100&ccb=1-7&_nc_sid=2a1932&_nc_ohc=vMaEFzXW5dQQ7kNvwFqHMQ6&_nc_oc=Adovevec9AqC5usaoKZvbzf4LIzi5Uq--uUURZuI-Ahxkw68Kgw3CEfDmOeM82k7BMar8Lrt3fqGMH3_KWjZngO7&_nc_zt=23&_nc_ht=scontent.fccu2-3.fna&_nc_gid=XR1g6tSaFypB40FWEgOwQw&_nc_ss=7a3a8&oh=00_Afw0JLTRin5skZf6H_DYwgT-2mQMGqNNdhkcu2Yu2i7FNg&oe=69D1E9B7" 
-          alt="Lakeside Dining" 
-          className="w-full h-full object-cover"
-          referrerPolicy="no-referrer"
+          src="/src/assets/images/cafe_hero_image_1781197913468.jpg" 
+          alt="OG by the Lake - Lakeside Dining" 
+          className="w-full h-full object-cover object-center"
         />
-        <div className="absolute inset-0 bg-black/40" />
+        <div className="absolute inset-0 bg-black/45" />
       </div>
 
       <div className="relative z-10 text-center text-white px-6 max-w-4xl">
@@ -119,24 +118,17 @@ const Hero = () => {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
         >
-          <span className="inline-block px-4 py-1 bg-accent rounded-full text-xs font-bold uppercase tracking-widest mb-6">
+          <span className="inline-block px-4 py-1 bg-accent rounded-full text-[10px] sm:text-xs font-bold uppercase tracking-widest mb-4 sm:mb-6">
             Kolkata's Premier Lakeside Escape
           </span>
-          <h1 className="text-6xl md:text-8xl font-serif mb-6 leading-tight">
+          <h1 className="text-4xl sm:text-6xl md:text-8xl font-serif mb-4 sm:mb-6 leading-tight">
             Sip, Savour & <br />
             <span className="italic">Socialize</span>
           </h1>
-          <p className="text-lg md:text-xl mb-10 opacity-90 max-w-2xl mx-auto font-light leading-relaxed">
+          <p className="text-base sm:text-lg md:text-xl mb-10 opacity-90 max-w-2xl mx-auto font-light leading-relaxed">
             Experience the serene Bali-themed ambience where North Indian, Chinese, and Italian flavors meet the ripple of the water.
           </p>
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-            <a href="#booking" className="btn-primary w-full sm:w-auto flex items-center justify-center gap-2">
-              Book a Table <ArrowRight size={18} />
-            </a>
-            <a href="#menu" className="btn-outline border-white text-white hover:bg-white hover:text-bali-green w-full sm:w-auto">
-              Explore Menu
-            </a>
-          </div>
+          {/* Buttons removed per user request */}
         </motion.div>
       </div>
 
@@ -452,7 +444,7 @@ const BookingForm = () => {
 
 const Ambience = () => {
   const images = [
-    "https://scontent.fccu2-3.fna.fbcdn.net/v/t39.30808-6/535109503_122215750700058358_166753588802139369_n.png?_nc_cat=100&ccb=1-7&_nc_sid=2a1932&_nc_ohc=vMaEFzXW5dQQ7kNvwFqHMQ6&_nc_oc=Adovevec9AqC5usaoKZvbzf4LIzi5Uq--uUURZuI-Ahxkw68Kgw3CEfDmOeM82k7BMar8Lrt3fqGMH3_KWjZngO7&_nc_zt=23&_nc_ht=scontent.fccu2-3.fna&_nc_gid=XR1g6tSaFypB40FWEgOwQw&_nc_ss=7a3a8&oh=00_Afw0JLTRin5skZf6H_DYwgT-2mQMGqNNdhkcu2Yu2i7FNg&oe=69D1E9B7",
+    "/src/assets/images/cafe_hero_image_1781197913468.jpg",
     "https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&q=80&w=1000",
     "https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=1000",
     "https://images.unsplash.com/photo-1537047902294-62a40c20a6ae?auto=format&fit=crop&q=80&w=1000"
@@ -475,7 +467,7 @@ const Ambience = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-4 gap-4 h-[600px]">
           <div className="md:col-span-2 h-full rounded-3xl overflow-hidden shadow-lg">
-            <img src={images[0]} alt="Ambience 1" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" referrerPolicy="no-referrer" />
+            <img src={images[0]} alt="Ambience 1" className="w-full h-full object-cover hover:scale-105 transition-transform duration-700" />
           </div>
           <div className="flex flex-col gap-4 h-full">
             <div className="h-1/2 rounded-3xl overflow-hidden shadow-lg">
